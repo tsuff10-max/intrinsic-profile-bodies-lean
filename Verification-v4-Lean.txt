@@ -1,0 +1,19 @@
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+518bc269f18f83bb59ef67337858a1dc4321d0012d9c3f842b8d5320bcd0f16d  IntrinsicBodiesV3.lean
+'Shift.same_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.rigid_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.flat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.iso_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.epi_meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.epi_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.reverse_epi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.separable_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.Probe.completeness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.Probe.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.maximal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.elementary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.no_theory' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shift.proper_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Lean exit code 0. All 16 dependency checks passed.
